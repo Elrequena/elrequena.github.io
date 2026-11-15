@@ -53,6 +53,14 @@ export class AppComponent {
       status: 'Completado'
     },
     {
+      name: 'Express Galery',
+      description: 'Composiciones dinámicas con imágenes y videos de carpetas locales',
+      url: 'https://elrequena.github.io/express-galery/',
+      icon: 'gallery',
+      gradient: 'var(--gradient-2)',
+      status: 'Completado'
+    },
+    {
       name: 'Responsive Store',
       description: 'Tienda responsiva en desarrollo',
       url: 'https://elrequena.github.io/responsive-store',
