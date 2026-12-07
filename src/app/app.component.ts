@@ -61,12 +61,12 @@ export class AppComponent {
       status: 'Completado'
     },
     {
-      name: 'Responsive Store',
-      description: 'Tienda responsiva en desarrollo',
-      url: 'https://elrequena.github.io/responsive-store',
-      icon: 'store',
-      gradient: 'var(--gradient-1)',
-      status: 'En desarrollo'
+      name: 'Piano Flow',
+      description: 'Práctica de piano visual: carga un MIDI o JSON y mira caer las notas sobre el teclado',
+      url: 'https://elrequena.github.io/piano-flow/',
+      icon: 'piano',
+      gradient: 'var(--gradient-3)',
+      status: 'Completado'
     },
   ]);
 
