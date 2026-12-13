@@ -68,6 +68,14 @@ export class AppComponent {
       gradient: 'var(--gradient-3)',
       status: 'Completado'
     },
+    {
+      name: 'MIDI Hand Splitter',
+      description: 'Separa un MIDI de piano en mano izquierda y derecha usando IA',
+      url: 'https://elrequena.github.io/midi-hand-splitter/',
+      icon: 'hands',
+      gradient: 'var(--gradient-1)',
+      status: 'Completado'
+    },
   ]);
 
   constructor() {
